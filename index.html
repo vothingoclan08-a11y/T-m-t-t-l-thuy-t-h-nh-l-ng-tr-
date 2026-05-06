@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tóm Tắt Đặc Điểm Lăng Trụ Đứng</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #f8fafc;
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="py-10 px-4">
+
+    <div class="max-w-5xl mx-auto">
+        <!-- Tiêu đề -->
+        <header class="text-center mb-10 bg-white p-8 rounded-3xl shadow-sm border border-gray-200">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-indigo-700 mb-3">🧊 LĂNG TRỤ ĐỨNG</h1>
+            <p class="text-xl text-gray-600 font-semibold">Tóm tắt siêu tốc đặc điểm hình học và công thức</p>
+        </header>
+
+        <!-- Điểm chung -->
+        <div class="bg-indigo-50 border-l-8 border-indigo-500 p-6 rounded-r-2xl mb-10 shadow-sm">
+            <h2 class="text-2xl font-bold text-indigo-800 mb-4">🌟 ĐẶC ĐIỂM CHUNG BẤT DI BẤT DỊCH</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded-xl shadow-sm">
+                    <p class="text-3xl mb-2">🥞</p>
+                    <h3 class="font-bold text-gray-800 text-lg">2 Mặt Đáy</h3>
+                    <p class="text-gray-600">Luôn song song và bằng nhau y hệt.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-sm">
+                    <p class="text-3xl mb-2">🚪</p>
+                    <h3 class="font-bold text-gray-800 text-lg">Mặt Bên</h3>
+                    <p class="text-gray-600">Luôn là các <strong>hình chữ nhật</strong>, vuông góc với mặt đáy.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-sm">
+                    <p class="text-3xl mb-2">📏</p>
+                    <h3 class="font-bold text-gray-800 text-lg">Cạnh Bên = Chiều Cao</h3>
+                    <p class="text-gray-600">Các cạnh bên song song, bằng nhau và chính là chiều cao lăng trụ.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- So sánh 2 loại -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+            
+            <!-- Lăng trụ tam giác -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border-t-8 border-rose-500 card-hover">
+                <div class="text-center mb-6">
+                    <div class="text-6xl mb-4">🔺</div>
+                    <h2 class="text-xl md:text-2xl font-extrabold text-rose-600 uppercase leading-snug">Hình Lăng Trụ Đứng Tam Giác</h2>
+                </div>
+                
+                <ul class="space-y-4 mt-6">
+                    <li class="flex items-center p-3 bg-rose-50 rounded-lg">
+                        <span class="text-rose-500 font-bold w-32">Mặt đáy:</span>
+                        <span class="text-gray-700 font-semibold">Hình tam giác</span>
+                    </li>
+                    <li class="flex items-center p-3 bg-rose-50 rounded-lg">
+                        <span class="text-rose-500 font-bold w-32">Số mặt bên:</span>
+                        <span class="text-gray-700 font-semibold">3 mặt bên</span>
+                    </li>
+                    <li class="flex items-center p-3 bg-rose-50 rounded-lg">
+                        <span class="text-rose-500 font-bold w-32">Số cạnh bên:</span>
+                        <span class="text-gray-700 font-semibold">3 cạnh bên</span>
+                    </li>
+                </ul>
+
+                <div class="mt-6 flex justify-around text-center bg-gray-50 py-4 rounded-xl border border-gray-100">
+                    <div>
+                        <p class="text-sm text-gray-500 font-bold">Mặt</p>
+                        <p class="text-2xl font-extrabold text-gray-800">5</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-bold">Đỉnh</p>
+                        <p class="text-2xl font-extrabold text-gray-800">6</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-bold">Cạnh</p>
+                        <p class="text-2xl font-extrabold text-gray-800">9</p>
+                    </div>
+                </div>
+
+                <!-- Hình minh hoạ Lăng trụ tam giác -->
+                <div class="mt-6 p-4 border-2 border-rose-200 rounded-xl bg-rose-50 flex flex-col items-center">
+                    <p class="text-sm text-rose-600 font-bold mb-3">🖼️ Hình minh hoạ</p>
+                    <div class="w-full py-6 bg-white border border-rose-100 rounded-lg flex flex-col items-center justify-center overflow-hidden shadow-inner">
+                        <svg viewBox="0 0 200 200" class="w-40 h-40 text-rose-500 drop-shadow-md" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+                            <!-- Mặt đáy trên và dưới -->
+                            <polygon points="100,30 150,70 50,70" fill="currentColor" fill-opacity="0.1"/>
+                            <polygon points="100,130 150,170 50,170" fill="currentColor" fill-opacity="0.1"/>
+                            <!-- Các cạnh bên (đường cao) -->
+                            <line x1="100" y1="30" x2="100" y2="130" stroke-dasharray="5,5" opacity="0.4"/>
+                            <line x1="150" y1="70" x2="150" y2="170" />
+                            <line x1="50" y1="70" x2="50" y2="170" />
+                            <!-- Các cạnh đáy dưới -->
+                            <line x1="50" y1="170" x2="100" y2="130" stroke-dasharray="5,5" opacity="0.4"/>
+                            <line x1="150" y1="170" x2="100" y2="130" stroke-dasharray="5,5" opacity="0.4"/>
+                            <line x1="50" y1="170" x2="150" y2="170" />
+                        </svg>
+                        <span class="mt-3 text-xs font-semibold text-rose-400"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lăng trụ tứ giác -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border-t-8 border-emerald-500 card-hover">
+                <div class="text-center mb-6">
+                    <div class="text-6xl mb-4">🟦</div>
+                    <h2 class="text-xl md:text-2xl font-extrabold text-emerald-600 uppercase leading-snug">Hình Lăng Trụ Đứng Tứ Giác</h2>
+                </div>
+                
+                <ul class="space-y-4 mt-6">
+                    <li class="flex items-center p-3 bg-emerald-50 rounded-lg">
+                        <span class="text-emerald-500 font-bold w-32">Mặt đáy:</span>
+                        <span class="text-gray-700 font-semibold">Hình tứ giác*</span>
+                    </li>
+                    <li class="flex items-center p-3 bg-emerald-50 rounded-lg">
+                        <span class="text-emerald-500 font-bold w-32">Số mặt bên:</span>
+                        <span class="text-gray-700 font-semibold">4 mặt bên</span>
+                    </li>
+                    <li class="flex items-center p-3 bg-emerald-50 rounded-lg">
+                        <span class="text-emerald-500 font-bold w-32">Số cạnh bên:</span>
+                        <span class="text-gray-700 font-semibold">4 cạnh bên</span>
+                    </li>
+                </ul>
+
+                <div class="mt-6 flex justify-around text-center bg-gray-50 py-4 rounded-xl border border-gray-100">
+                    <div>
+                        <p class="text-sm text-gray-500 font-bold">Mặt</p>
+                        <p class="text-2xl font-extrabold text-gray-800">6</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-bold">Đỉnh</p>
+                        <p class="text-2xl font-extrabold text-gray-800">8</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-bold">Cạnh</p>
+                        <p class="text-2xl font-extrabold text-gray-800">12</p>
+                    </div>
+                </div>
+                
+                <p class="text-xs text-gray-400 mt-4 text-center italic">* Hình hộp chữ nhật và hình lập phương cũng thuộc loại này.</p>
+
+                <!-- Hình minh hoạ Lăng trụ tứ giác -->
+                <div class="mt-6 p-4 border-2 border-emerald-200 rounded-xl bg-emerald-50 flex flex-col items-center">
+                    <p class="text-sm text-emerald-600 font-bold mb-3">🖼️ Hình minh hoạ</p>
+                    <div class="w-full py-6 bg-white border border-emerald-100 rounded-lg flex flex-col items-center justify-center overflow-hidden shadow-inner">
+                        <svg viewBox="0 0 200 200" class="w-40 h-40 text-emerald-500 drop-shadow-md" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+                            <!-- Mặt trước -->
+                            <rect x="40" y="60" width="90" height="100" fill="currentColor" fill-opacity="0.1"/>
+                            
+                            <!-- Các cạnh nhìn thấy của mặt sau (nét liền) -->
+                            <line x1="70" y1="30" x2="160" y2="30" /> <!-- Cạnh trên -->
+                            <line x1="160" y1="30" x2="160" y2="130" /> <!-- Cạnh phải -->
+                            
+                            <!-- Các cạnh nối nhìn thấy (nét liền) -->
+                            <line x1="40" y1="60" x2="70" y2="30" />
+                            <line x1="130" y1="60" x2="160" y2="30" />
+                            <line x1="130" y1="160" x2="160" y2="130" />
+                            
+                            <!-- Các cạnh bị khuất (nét đứt) -->
+                            <line x1="70" y1="30" x2="70" y2="130" stroke-dasharray="5,5" opacity="0.4" /> <!-- Cạnh trái mặt sau -->
+                            <line x1="70" y1="130" x2="160" y2="130" stroke-dasharray="5,5" opacity="0.4" /> <!-- Cạnh dưới mặt sau -->
+                            <line x1="40" y1="160" x2="70" y2="130" stroke-dasharray="5,5" opacity="0.4" /> <!-- Cạnh nối góc dưới trái -->
+                        </svg>
+                        <span class="mt-3 text-xs font-semibold text-emerald-400"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phần Công thức Toán học -->
+        <div class="bg-amber-50 rounded-3xl p-8 shadow-sm border-t-8 border-amber-500">
+            <h2 class="text-2xl font-bold text-amber-800 mb-6 text-center">🧮 CÔNG THỨC TOÁN HỌC CỐT LÕI</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Công thức 1: Diện tích xung quanh -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-amber-100 card-hover">
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl mr-3">🎁</span>
+                        <h3 class="text-xl font-bold text-amber-700">1. Diện Tích Xung Quanh</h3>
+                    </div>
+                    
+                    <div class="bg-amber-100 py-4 px-2 rounded-xl text-center mb-4 border border-amber-200">
+                        <span class="text-2xl md:text-3xl font-extrabold text-amber-900">
+                            S<sub>xq</sub> = C<sub>đáy</sub> &times; h
+                        </span>
+                    </div>
+                    
+                    <div class="text-gray-600 bg-gray-50 p-4 rounded-lg">
+                        <p class="font-bold text-gray-800 mb-2 border-b pb-2">Trong đó:</p>
+                        <ul class="space-y-2 mt-2">
+                            <li><span class="font-bold text-amber-700">C<sub>đáy</sub></span> : Chu vi của mặt đáy.</li>
+                            <li><span class="font-bold text-amber-700">h</span> : Chiều cao của lăng trụ (chính là độ dài của cạnh bên).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Công thức 2: Thể tích -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-amber-100 card-hover">
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl mr-3">🧊</span>
+                        <h3 class="text-xl font-bold text-amber-700">2. Thể Tích</h3>
+                    </div>
+                    
+                    <div class="bg-amber-100 py-4 px-2 rounded-xl text-center mb-4 border border-amber-200">
+                        <span class="text-2xl md:text-3xl font-extrabold text-amber-900">
+                            V = S<sub>đáy</sub> &times; h
+                        </span>
+                    </div>
+                    
+                    <div class="text-gray-600 bg-gray-50 p-4 rounded-lg">
+                        <p class="font-bold text-gray-800 mb-2 border-b pb-2">Trong đó:</p>
+                        <ul class="space-y-2 mt-2">
+                            <li><span class="font-bold text-amber-700">S<sub>đáy</sub></span> : Diện tích của mặt đáy.</li>
+                            <li><span class="font-bold text-amber-700">h</span> : Chiều cao của lăng trụ (chính là độ dài của cạnh bên).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="text-center mt-6 text-amber-800 font-semibold italic">
+                💡 Mẹo nhỏ: Hãy luôn nhớ kiểm tra xem các kích thước đã cùng đơn vị đo chưa nhé!
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
